@@ -1,0 +1,3 @@
+See veebileht on mõeldud tutvustama tudengitele erinevaid õpivõimalusi Tartu linnas, kui kodus või ühikas enam passida ei jaksa. On mainitud nii Delta keskust, Tartu Ülikooli raamatukogu kui ka erinevaid kohvikuid Tartu peal.
+Projekti autoriteks on Informaatika esimese aasta tudengid Holden Karl Hain, Julius Välja ning Karro Soosaar.
+Tiimisiseselt jaotasime vahelehed omavahel ära, Holden ning Karro tegelesid rohkem info kogumise ja html-ga, Julius tegeles rohkem css-ga, kuid kahtlemata andsid kõik oma panuse mõlemas.
